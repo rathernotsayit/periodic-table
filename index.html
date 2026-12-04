@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Periodic Table of the Elements</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>Periodic Table of the Elements</h1>
+    <p class="subtitle">Click any element for details • Hover to highlight</p>
+  </header>
+
+  <div class="legend">
+    <div class="legend-item"><span class="swatch alkali"></span> Alkali metal</div>
+    <div class="legend-item"><span class="swatch alkaline-earth"></span> Alkaline earth metal</div>
+    <div class="legend-item"><span class="swatch transition"></span> Transition metal</div>
+    <div class="legend-item"><span class="swatch post-transition"></span> Post-transition metal</div>
+    <div class="legend-item"><span class="swatch metalloid"></span> Metalloid</div>
+    <div class="legend-item"><span class="swatch nonmetal"></span> Nonmetal</div>
+    <div class="legend-item"><span class="swatch halogen"></span> Halogen</div>
+    <div class="legend-item"><span class="swatch noble"></span> Noble gas</div>
+    <div class="legend-item"><span class="swatch lanthanide"></span> Lanthanide</div>
+    <div class="legend-item"><span class="swatch actinide"></span> Actinide</div>
+    <div class="legend-item"><span class="swatch unknown"></span> Unknown</div>
+  </div>
+
+  <div class="table-wrapper">
+    <div id="periodic-table" class="periodic-table"></div>
+  </div>
+
+  <!-- Detail modal -->
+  <div id="modal" class="modal hidden">
+    <div class="modal-content">
+      <button class="close-btn" id="close-modal">&times;</button>
+      <div class="modal-header">
+        <div class="modal-symbol" id="m-symbol"></div>
+        <div>
+          <h2 id="m-name"></h2>
+          <p id="m-category"></p>
+        </div>
+      </div>
+      <div class="modal-body">
+        <div class="info-grid">
+          <div><span class="label">Atomic Number</span><span id="m-number"></span></div>
+          <div><span class="label">Atomic Mass</span><span id="m-mass"></span></div>
+          <div><span class="label">Group</span><span id="m-group"></span></div>
+          <div><span class="label">Period</span><span id="m-period"></span></div>
+          <div><span class="label">Electron Config</span><span id="m-config"></span></div>
+          <div><span class="label">State (STP)</span><span id="m-state"></span></div>
+        </div>
+        <p class="description" id="m-desc"></p>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <p>Interactive Periodic Table • Data based on IUPAC standard values</p>
+  </footer>
+
+  <script src="elements.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
